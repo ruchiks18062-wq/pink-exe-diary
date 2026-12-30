@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PINK.exe | My Digital Diary</title>
+  <link rel="stylesheet" href="styles.css">
+</head><body>  <div class="sparkle sparkle-one">♥</div>
+  <div class="sparkle sparkle-two">♥</div>
+  <div class="sparkle sparkle-three">♥</div>  <header class="header">
+    <div class="logo">PINK.exe</div>
+    <p>WELCOME TO MY LITTLE WORLD</p>
+    <div id="clock"></div>
+  </header>  <nav>
+    <a href="#home">HOME</a>
+    <a href="#diary">MY DIARY</a>
+    <a href="#memories">MEMORIES</a>
+  </nav>  <main><section class="welcome" id="home">
+  <h2>♡ Hello, beautiful world! ♡</h2>
+  <p>A little digital space for my thoughts and memories.</p>
+  <p class="subtitle">EST. 2004 | MADE WITH LOVE</p>
+</section>
+
+<section class="diary" id="diary">
+  <h2>MY DIGITAL DIARY</h2>
+
+  <label for="entryTitle">ENTRY TITLE</label>
+  <input id="entryTitle" placeholder="Give your entry a title...">
+
+  <label for="entryText">YOUR THOUGHTS</label>
+  <textarea id="entryText" placeholder="Dear diary..."></textarea>
+
+  <button id="saveButton">♥ SAVE ENTRY ♥</button>
+
+  <h3 class="saved-heading">MY SAVED ENTRIES</h3>
+  <div id="entries"></div>
+</section>
+
+<section class="memories" id="memories">
+  <h2>♡ LITTLE MEMORIES ♡</h2>
+  <p>Every little moment matters.</p>
+</section>
+
+  </main>  <footer>
+    PINK.exe © 2004 — MY LITTLE DIGITAL UNIVERSE
+  </footer>  <script src="script.js"></script></body>
+</html>
